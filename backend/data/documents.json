@@ -1,0 +1,242 @@
+[
+  {
+    "id": "doc001",
+    "title": "Pengenalan Dasar Python untuk Pemula",
+    "category": "Python",
+    "author": "Ahmad Rizki",
+    "date": "2024-01-15",
+    "content": "Python adalah bahasa pemrograman tingkat tinggi yang mudah dipelajari. Python memiliki sintaks yang sederhana dan mudah dibaca. Python sangat populer untuk data science, machine learning, dan web development. Dalam tutorial ini kita akan mempelajari dasar-dasar Python seperti variabel, tipe data, dan operasi dasar. Python menggunakan indentasi untuk menandai blok kode. Untuk memulai belajar Python, Anda hanya perlu menginstall Python interpreter dan text editor. Python mendukung multiple programming paradigms termasuk procedural, object-oriented, dan functional programming."
+  },
+  {
+    "id": "doc002",
+    "title": "Memahami Loop dan Iterasi di Python",
+    "category": "Python",
+    "author": "Siti Nurhaliza",
+    "date": "2024-01-20",
+    "content": "Loop adalah struktur kontrol yang memungkinkan kita mengeksekusi blok kode berulang kali. Python memiliki dua jenis loop utama yaitu for loop dan while loop. For loop digunakan untuk iterasi melalui sequence seperti list, tuple, atau string. While loop akan terus berjalan selama kondisi tertentu terpenuhi. Python juga menyediakan break dan continue statement untuk mengontrol alur loop. List comprehension adalah cara pythonic untuk membuat loop yang menghasilkan list. Loop sangat berguna untuk memproses data dalam jumlah besar dan melakukan operasi berulang."
+  },
+  {
+    "id": "doc003",
+    "title": "Function dan Parameter di Python",
+    "category": "Python",
+    "author": "Budi Santoso",
+    "date": "2024-02-01",
+    "content": "Function adalah blok kode yang dapat digunakan kembali untuk melakukan tugas tertentu. Untuk mendefinisikan function di Python kita menggunakan keyword def. Function dapat menerima parameter dan mengembalikan nilai menggunakan return statement. Python mendukung berbagai jenis parameter seperti positional arguments, keyword arguments, default parameters, dan variable-length arguments. Lambda function adalah function anonim yang ditulis dalam satu baris. Function membantu membuat kode lebih modular, reusable, dan mudah dimaintain. Best practice dalam membuat function adalah memberikan nama yang deskriptif dan menulis docstring."
+  },
+  {
+    "id": "doc004",
+    "title": "JavaScript untuk Web Development Modern",
+    "category": "JavaScript",
+    "author": "Maria Elena",
+    "date": "2024-01-10",
+    "content": "JavaScript adalah bahasa pemrograman yang berjalan di browser web. JavaScript digunakan untuk membuat website menjadi interaktif dan dinamis. Modern JavaScript atau ES6 memperkenalkan banyak fitur baru seperti arrow function, template literals, dan destructuring. JavaScript dapat digunakan untuk frontend development dengan framework seperti React, Vue, atau Angular. JavaScript juga dapat digunakan di backend dengan Node.js. Asynchronous programming di JavaScript menggunakan callback, promises, dan async await. JavaScript memiliki ekosistem package yang sangat besar melalui npm."
+  },
+  {
+    "id": "doc005",
+    "title": "Mengenal Arrow Function di JavaScript ES6",
+    "category": "JavaScript",
+    "author": "John Doe",
+    "date": "2024-02-05",
+    "content": "Arrow function adalah sintaks baru untuk mendefinisikan function di JavaScript ES6. Arrow function memiliki sintaks yang lebih ringkas dibanding function biasa. Arrow function menggunakan tanda panah => untuk mendefinisikan function. Keuntungan arrow function adalah sintaks yang lebih pendek dan lexical binding dari this keyword. Arrow function sangat berguna untuk callback function dan method chaining. Namun arrow function tidak bisa digunakan sebagai constructor dan tidak memiliki arguments object. Arrow function membuat kode JavaScript lebih clean dan modern."
+  },
+  {
+    "id": "doc006",
+    "title": "Asynchronous Programming dengan Promise di JavaScript",
+    "category": "JavaScript",
+    "author": "Sarah Williams",
+    "date": "2024-02-10",
+    "content": "Promise adalah object yang merepresentasikan hasil dari operasi asynchronous di JavaScript. Promise memiliki tiga state yaitu pending, fulfilled, dan rejected. Untuk membuat promise kita menggunakan constructor new Promise. Promise memiliki method then untuk handle success dan catch untuk handle error. Promise chain memungkinkan kita untuk melakukan multiple asynchronous operations secara berurutan. Promise.all berguna untuk menjalankan multiple promises secara parallel. Async await adalah syntax sugar yang membuat promise lebih mudah dibaca seperti synchronous code."
+  },
+  {
+    "id": "doc007",
+    "title": "Dasar-Dasar Java untuk Pemrograman Berorientasi Objek",
+    "category": "Java",
+    "author": "Andi Wijaya",
+    "date": "2024-01-25",
+    "content": "Java adalah bahasa pemrograman berorientasi objek yang populer untuk enterprise applications. Java berjalan di Java Virtual Machine atau JVM yang membuat Java platform independent. Konsep utama Java adalah class dan object. Class adalah blueprint untuk membuat object. Java memiliki empat pilar OOP yaitu encapsulation, inheritance, polymorphism, dan abstraction. Java menggunakan strong typing system dan garbage collection untuk memory management. Java sangat populer untuk backend development, Android development, dan enterprise applications."
+  },
+  {
+    "id": "doc008",
+    "title": "Inheritance dan Polymorphism di Java",
+    "category": "Java",
+    "author": "Dewi Kartika",
+    "date": "2024-02-15",
+    "content": "Inheritance adalah mekanisme dimana satu class dapat mewarisi properties dan methods dari class lain. Inheritance menggunakan keyword extends di Java. Parent class disebut superclass sedangkan child class disebut subclass. Polymorphism memungkinkan object untuk memiliki banyak bentuk. Method overriding adalah bentuk runtime polymorphism di Java. Method overloading adalah bentuk compile time polymorphism. Interface dan abstract class digunakan untuk mencapai abstraction di Java. Inheritance membuat kode lebih reusable dan maintainable."
+  },
+  {
+    "id": "doc009",
+    "title": "Exception Handling di Java",
+    "category": "Java",
+    "author": "Rama Kusuma",
+    "date": "2024-02-20",
+    "content": "Exception handling adalah mekanisme untuk menangani runtime errors di Java. Java menggunakan try catch block untuk handle exceptions. Try block berisi kode yang mungkin throw exception. Catch block berisi kode untuk handle exception. Finally block akan selalu dieksekusi terlepas dari ada exception atau tidak. Java memiliki dua tipe exception yaitu checked exception dan unchecked exception. Throw keyword digunakan untuk melempar exception secara manual. Throws keyword digunakan untuk mendeklarasikan exception di method signature. Custom exception dapat dibuat dengan extend Exception class."
+  },
+  {
+    "id": "doc010",
+    "title": "Pengenalan C++ untuk System Programming",
+    "category": "C++",
+    "author": "Victor Hugo",
+    "date": "2024-01-30",
+    "content": "C++ adalah bahasa pemrograman yang powerful untuk system programming dan game development. C++ adalah extension dari bahasa C dengan penambahan fitur object oriented programming. C++ memberikan kontrol langsung terhadap memory management melalui pointers. C++ memiliki performa yang sangat tinggi karena compiled language. STL atau Standard Template Library menyediakan data structures dan algorithms yang siap pakai. C++ mendukung multiple programming paradigms termasuk procedural, object-oriented, dan generic programming. C++ digunakan untuk aplikasi yang membutuhkan performa tinggi seperti game engines, operating systems, dan embedded systems."
+  },
+  {
+    "id": "doc011",
+    "title": "Pointers dan Memory Management di C++",
+    "category": "C++",
+    "author": "Lisa Anderson",
+    "date": "2024-02-08",
+    "content": "Pointer adalah variabel yang menyimpan alamat memory dari variabel lain. Pointer memberikan kontrol langsung terhadap memory di C++. Untuk mendeklarasikan pointer kita menggunakan asterisk operator. Dereference operator digunakan untuk mengakses nilai dari alamat yang ditunjuk pointer. Dynamic memory allocation menggunakan operator new dan delete. Memory leak terjadi ketika allocated memory tidak di deallocate. Smart pointers seperti unique_ptr dan shared_ptr membantu automatic memory management. Understanding pointers adalah fundamental untuk menjadi C++ programmer yang baik."
+  },
+  {
+    "id": "doc012",
+    "title": "Template dan Generic Programming di C++",
+    "category": "C++",
+    "author": "Michael Chen",
+    "date": "2024-02-12",
+    "content": "Template adalah fitur C++ untuk generic programming yang memungkinkan kode bekerja dengan berbagai tipe data. Function template memungkinkan kita membuat function yang bekerja dengan berbagai tipe. Class template memungkinkan kita membuat class yang generic. Template specialization memungkinkan kita membuat versi khusus dari template untuk tipe tertentu. STL containers seperti vector dan map menggunakan template. Template metaprogramming adalah teknik advanced untuk compile-time computation. Template membuat kode lebih reusable dan type-safe."
+  },
+  {
+    "id": "doc013",
+    "title": "PHP untuk Web Development Backend",
+    "category": "PHP",
+    "author": "Rahman Abdullah",
+    "date": "2024-01-18",
+    "content": "PHP adalah bahasa pemrograman server-side yang populer untuk web development. PHP berjalan di server dan menghasilkan HTML yang dikirim ke browser. PHP mudah dipelajari dan memiliki sintaks yang mirip dengan C dan Java. PHP dapat embedded langsung di dalam HTML code. PHP mendukung berbagai database terutama MySQL. Framework PHP populer seperti Laravel dan Symfony membuat development lebih cepat. PHP digunakan oleh banyak CMS seperti WordPress, Drupal, dan Joomla. Modern PHP atau PHP 7 dan 8 memiliki performa yang jauh lebih baik."
+  },
+  {
+    "id": "doc014",
+    "title": "Database Connection dengan PDO di PHP",
+    "category": "PHP",
+    "author": "Nina Safitri",
+    "date": "2024-02-03",
+    "content": "PDO atau PHP Data Objects adalah interface untuk mengakses database di PHP. PDO mendukung berbagai database seperti MySQL, PostgreSQL, dan SQLite. PDO menggunakan prepared statements untuk mencegah SQL injection. Prepared statements memisahkan SQL query dari data yang di input user. PDO menyediakan error handling yang lebih baik dengan exceptions. PDO menggunakan object-oriented interface yang konsisten. Connection ke database dibuat dengan PDO constructor. PDO adalah cara modern dan aman untuk berinteraksi dengan database di PHP."
+  },
+  {
+    "id": "doc015",
+    "title": "Laravel Framework untuk PHP Development",
+    "category": "PHP",
+    "author": "Farhan Maulana",
+    "date": "2024-02-18",
+    "content": "Laravel adalah PHP framework yang populer untuk web application development. Laravel menggunakan MVC architecture pattern yang membuat kode terstruktur. Eloquent ORM membuat database interaction lebih mudah dengan active record pattern. Blade adalah template engine Laravel yang powerful dan elegant. Laravel menyediakan authentication dan authorization yang siap pakai. Artisan adalah command line tool Laravel untuk generate code dan manage application. Laravel memiliki ekosistem yang lengkap dengan package manager composer. Laravel membuat PHP development lebih productive dan enjoyable."
+  },
+  {
+    "id": "doc016",
+    "title": "Data Structures: Array dan List di Python",
+    "category": "Python",
+    "author": "Indah Permata",
+    "date": "2024-02-25",
+    "content": "Array dan list adalah struktur data fundamental untuk menyimpan koleksi data. Python list adalah dynamic array yang dapat menyimpan berbagai tipe data. List methods seperti append, insert, remove, dan pop digunakan untuk memanipulasi list. List slicing memungkinkan kita mengakses subset dari list. List comprehension adalah cara pythonic untuk membuat list baru dari list existing. NumPy array lebih efisien untuk operasi numerik dibanding Python list. Understanding list dan array operations sangat penting untuk data processing di Python."
+  },
+  {
+    "id": "doc017",
+    "title": "Object Oriented Programming di Python",
+    "category": "Python",
+    "author": "Yoga Pratama",
+    "date": "2024-03-01",
+    "content": "Object Oriented Programming atau OOP adalah paradigma pemrograman berbasis object. Python mendukung OOP dengan class dan object. Class mendefinisikan blueprint sedangkan object adalah instance dari class. Constructor method __init__ digunakan untuk initialize object. Instance variables menyimpan state dari object sedangkan class variables shared antar instances. Inheritance memungkinkan class mewarisi properties dari parent class. Encapsulation menggunakan private dan protected attributes dengan underscore convention. Polymorphism dicapai dengan method overriding. OOP membuat kode lebih organized dan maintainable."
+  },
+  {
+    "id": "doc018",
+    "title": "DOM Manipulation dengan JavaScript",
+    "category": "JavaScript",
+    "author": "Kevin Tanaka",
+    "date": "2024-02-28",
+    "content": "DOM atau Document Object Model adalah representasi struktur HTML sebagai tree of objects. JavaScript dapat memanipulasi DOM untuk mengubah content, style, dan structure dari webpage. Method getElementById dan querySelector digunakan untuk select DOM elements. Property innerHTML dan textContent digunakan untuk mengubah content. Method createElement dan appendChild digunakan untuk menambah elements. Event listeners digunakan untuk handle user interactions seperti click dan submit. DOM manipulation adalah fundamental skill untuk frontend JavaScript development."
+  },
+  {
+    "id": "doc019",
+    "title": "REST API Development dengan Java Spring Boot",
+    "category": "Java",
+    "author": "Diana Puspita",
+    "date": "2024-03-05",
+    "content": "Spring Boot adalah framework Java untuk membuat production-ready applications dengan mudah. Spring Boot sangat populer untuk REST API development. REST API menggunakan HTTP methods seperti GET, POST, PUT, dan DELETE. Controller class handle incoming HTTP requests dan return responses. Service layer berisi business logic sedangkan repository layer handle database operations. Spring Boot menyediakan auto-configuration yang mengurangi boilerplate code. Annotation seperti @RestController dan @RequestMapping membuat routing mudah. Spring Boot sangat cocok untuk microservices architecture."
+  },
+  {
+    "id": "doc020",
+    "title": "STL Containers: Vector dan Map di C++",
+    "category": "C++",
+    "author": "Robert Chang",
+    "date": "2024-03-10",
+    "content": "STL atau Standard Template Library menyediakan containers yang siap pakai di C++. Vector adalah dynamic array yang dapat grow dan shrink automatically. Vector menyediakan random access dengan index seperti array. Map adalah associative container yang menyimpan key-value pairs. Map menggunakan red-black tree untuk maintain sorted order. Unordered_map menggunakan hash table untuk faster lookup. Iterator digunakan untuk traverse elements dalam containers. STL containers membuat data structure implementation lebih mudah dan efisien."
+  },
+  {
+    "id": "doc021",
+    "title": "Composer dan Dependency Management di PHP",
+    "category": "PHP",
+    "author": "Lina Marlina",
+    "date": "2024-03-15",
+    "content": "Composer adalah dependency manager untuk PHP seperti npm untuk JavaScript. Composer memudahkan installation dan update dari third-party libraries. File composer.json mendefinisikan dependencies yang dibutuhkan project. Composer install command download semua dependencies ke vendor directory. Autoloading dengan composer menghilangkan kebutuhan untuk manual require files. Packagist adalah repository utama untuk PHP packages. Composer update command update dependencies ke versi terbaru sesuai constraints. Composer adalah tool essential untuk modern PHP development."
+  },
+  {
+    "id": "doc022",
+    "title": "Debugging Techniques di Python",
+    "category": "Python",
+    "author": "Eko Prasetyo",
+    "date": "2024-03-20",
+    "content": "Debugging adalah proses menemukan dan memperbaiki bugs di code. Python menyediakan berbagai tools untuk debugging. Print statements adalah cara sederhana untuk debug dengan mencetak values. Python debugger atau pdb adalah interactive debugger built-in. Breakpoints memungkinkan kita pause execution dan inspect variables. Try except blocks digunakan untuk catch dan handle exceptions. Logging module lebih baik dari print untuk production code. IDE seperti PyCharm dan VSCode menyediakan visual debugger. Good debugging skills membuat development process lebih efisien."
+  },
+  {
+    "id": "doc023",
+    "title": "React Hooks: useState dan useEffect",
+    "category": "JavaScript",
+    "author": "Amanda Silva",
+    "date": "2024-03-25",
+    "content": "React Hooks adalah feature yang memungkinkan functional components memiliki state dan lifecycle. useState hook digunakan untuk add state ke functional components. useState return array dengan current state dan setter function. useEffect hook digunakan untuk perform side effects seperti API calls. useEffect runs after every render by default. Dependency array di useEffect mengontrol kapan effect re-runs. Custom hooks memungkinkan kita reuse stateful logic antar components. Hooks membuat React code lebih simple dan reusable."
+  },
+  {
+    "id": "doc024",
+    "title": "Multithreading di Java",
+    "category": "Java",
+    "author": "Hendra Gunawan",
+    "date": "2024-04-01",
+    "content": "Multithreading memungkinkan program menjalankan multiple tasks secara concurrent. Java menyediakan built-in support untuk multithreading. Thread dapat dibuat dengan extend Thread class atau implement Runnable interface. Method start() digunakan untuk mulai menjalankan thread. Synchronized keyword digunakan untuk prevent race conditions. Thread communication menggunakan wait() dan notify() methods. Thread pools dengan ExecutorService manage multiple threads efficiently. Understanding multithreading penting untuk membuat responsive applications."
+  },
+  {
+    "id": "doc025",
+    "title": "File I/O Operations di C++",
+    "category": "C++",
+    "author": "Grace Liu",
+    "date": "2024-04-05",
+    "content": "File input output operations memungkinkan program read dan write data ke files. C++ menyediakan fstream library untuk file operations. ifstream digunakan untuk read dari files sedangkan ofstream untuk write. File modes seperti ios::in dan ios::out menentukan operation type. File harus di open sebelum digunakan dan di close setelah selesai. Error handling penting untuk check apakah file operation berhasil. Binary file operations menggunakan read() dan write() methods. File I/O adalah skill fundamental untuk data persistence di C++."
+  },
+  {
+    "id": "doc026",
+    "title": "Session dan Cookie Management di PHP",
+    "category": "PHP",
+    "author": "Taufik Hidayat",
+    "date": "2024-04-10",
+    "content": "Sessions dan cookies digunakan untuk maintain state di web applications. Session menyimpan data di server side sedangkan cookie di client side. PHP session dimulai dengan session_start() function. Session variables stored dalam superglobal $_SESSION array. Cookies dibuat dengan setcookie() function dan accessed via $_COOKIE. Session ID disimpan dalam cookie untuk identify user. Session security penting untuk prevent session hijacking. Session dan cookie management essential untuk authentication dan user tracking."
+  },
+  {
+    "id": "doc027",
+    "title": "Python Decorators dan Higher Order Functions",
+    "category": "Python",
+    "author": "Ratna Sari",
+    "date": "2024-04-15",
+    "content": "Decorators adalah functions yang modify behavior dari other functions. Decorators menggunakan @ syntax di atas function definition. Higher order functions adalah functions yang take atau return other functions. Map, filter, dan reduce adalah built-in higher order functions di Python. Decorators berguna untuk add functionality tanpa modify original function. Common use cases termasuk logging, timing, dan access control. Functools module menyediakan decorator utilities seperti wraps. Understanding decorators dan higher order functions membuat Python code lebih elegant dan powerful."
+  },
+  {
+    "id": "doc028",
+    "title": "ES6 Modules dan Import Export di JavaScript",
+    "category": "JavaScript",
+    "author": "Daniel Martinez",
+    "date": "2024-04-20",
+    "content": "ES6 modules adalah JavaScript's built-in module system. Export keyword digunakan untuk expose functions, objects, atau values dari module. Import keyword digunakan untuk use exported items dari other modules. Named exports memungkinkan multiple exports per file. Default export hanya satu per file dan imported tanpa curly braces. Module bundlers seperti Webpack process modules untuk browser compatibility. Dynamic imports dengan import() function memungkinkan lazy loading. Modules membuat JavaScript code lebih organized dan maintainable."
+  },
+  {
+    "id": "doc029",
+    "title": "Collections Framework di Java",
+    "category": "Java",
+    "author": "Sri Mulyani",
+    "date": "2024-04-25",
+    "content": "Collections Framework adalah architecture untuk represent dan manipulate collections di Java. Interface List, Set, dan Map adalah core interfaces dalam Collections. ArrayList dan LinkedList adalah implementations dari List interface. HashSet dan TreeSet implement Set interface untuk store unique elements. HashMap dan TreeMap implement Map interface untuk key-value storage. Collections class menyediakan static utility methods untuk collections. Generics memastikan type safety dalam collections. Understanding Collections Framework essential untuk Java development."
+  },
+  {
+    "id": "doc030",
+    "title": "RAII dan Smart Pointers di Modern C++",
+    "category": "C++",
+    "author": "William Zhang",
+    "date": "2024-05-01",
+    "content": "RAII atau Resource Acquisition Is Initialization adalah C++ technique untuk resource management. Smart pointers adalah RAII wrappers untuk raw pointers yang handle memory automatically. unique_ptr provides exclusive ownership dengan automatic deletion. shared_ptr uses reference counting untuk shared ownership. weak_ptr prevents circular references dengan shared_ptr. Smart pointers eliminate manual delete dan prevent memory leaks. Make_unique dan make_shared adalah recommended ways untuk create smart pointers. Modern C++ code should use smart pointers instead of raw pointers untuk better safety."
+  }
+]
